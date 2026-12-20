@@ -6,7 +6,7 @@ export function WhatsAppButton() {
       rel="noopener noreferrer"
       aria-label="Chat with MAAN NOIRE on WhatsApp"
       title="Chat on WhatsApp"
-      className="fixed right-5 bottom-5 z-40 flex h-13 w-13 items-center justify-center rounded-full bg-[#25D366] text-[#FFFFFF] shadow-[0_10px_28px_rgba(37,211,102,0.3)] transition-all duration-300 hover:scale-105 hover:bg-[#22c35e] hover:shadow-[0_14px_36px_rgba(37,211,102,0.48)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFFFF] sm:right-7 sm:bottom-7 sm:h-14 sm:w-14"
+      className="fixed right-5 bottom-16 z-40 flex h-13 w-13 items-center justify-center rounded-full bg-[#25D366] text-[#FFFFFF] shadow-[0_10px_28px_rgba(37,211,102,0.3)] transition-all duration-300 hover:scale-105 hover:bg-[#22c35e] hover:shadow-[0_14px_36px_rgba(37,211,102,0.48)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFFFF] sm:right-7 sm:bottom-20 sm:h-14 sm:w-14"
     >
       <svg
         viewBox="0 0 32 32"

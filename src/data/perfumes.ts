@@ -19,7 +19,7 @@ export interface PerfumeItem {
 }
 
 export interface ContactPlaceholder {
-  id: 'instagram' | 'whatsapp' | 'email';
+  id: 'instagram' | 'whatsapp' | 'facebook';
   label: string;
   placeholderValue: string;
   actionLabel: string;
@@ -74,9 +74,9 @@ export const BRAND_DATA = {
       {
         id: 'instagram',
         label: 'Instagram',
-        placeholderValue: 'Instagram Handle Placeholder',
+        placeholderValue: '@maannoire.scents',
         actionLabel: 'Connect via Instagram',
-        href: null,
+        href: 'https://www.instagram.com/maannoire.scents?gwpx=MWw3aW91NGd4YTRrag==',
       },
       {
         id: 'whatsapp',
@@ -86,11 +86,11 @@ export const BRAND_DATA = {
         href: 'https://wa.me/923164900089',
       },
       {
-        id: 'email',
-        label: 'Email',
-        placeholderValue: 'Email Address Placeholder',
-        actionLabel: 'Send an Inquiry',
-        href: null,
+        id: 'facebook',
+        label: 'Facebook',
+        placeholderValue: 'MAAN NOIRE Official',
+        actionLabel: 'Follow on Facebook',
+        href: 'https://www.facebook.com/profile.php?id=61591227025335',
       },
     ] as ContactPlaceholder[],
   },
@@ -101,7 +101,7 @@ export const PERFUMES: PerfumeItem[] = [
     id: 'soulmate',
     indexLabel: '01',
     name: 'SOULMATE',
-    inspiredBy: '[Perfume Name]',
+    inspiredBy: 'Stronger With You Intensely',
     tagline: 'A CONNECTION BEYOND WORDS.',
     description:
       'A captivating fragrance that celebrates warmth, intimacy and timeless elegance. Soulmate leaves an impression that feels both personal and unforgettable.',
@@ -119,7 +119,7 @@ export const PERFUMES: PerfumeItem[] = [
     id: 'cash-queen',
     indexLabel: '02',
     name: 'CASH QUEEN',
-    inspiredBy: '[Perfume Name]',
+    inspiredBy: 'Yum Marshmallow',
     tagline: 'CONFIDENCE HAS ITS OWN FRAGRANCE.',
     description:
       'Bold, glamorous and unapologetically confident. Cash Queen represents sophistication and individuality through a captivating floral and sweet character.',
@@ -137,7 +137,7 @@ export const PERFUMES: PerfumeItem[] = [
     id: 'hidden-talent',
     indexLabel: '03',
     name: 'HIDDEN TALENT',
-    inspiredBy: '[Perfume Name]',
+    inspiredBy: 'JPG Le Male Elixir',
     tagline: 'NOTHING ORDINARY ABOUT YOU.',
     description:
       'An intriguing fragrance that balances refreshing freshness with a mysterious and refined character. Hidden Talent is made for those who stand apart.',
@@ -155,7 +155,7 @@ export const PERFUMES: PerfumeItem[] = [
     id: 'furious',
     indexLabel: '04',
     name: 'FURIOUS',
-    inspiredBy: '[Perfume Name]',
+    inspiredBy: 'Lacoste White',
     tagline: 'MAKE YOUR PRESENCE UNFORGETTABLE.',
     description:
       'An intense and powerful fragrance with a bold personality. Furious expresses strength, confidence and a commanding presence through its deep, sophisticated character.',

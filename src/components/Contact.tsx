@@ -1,12 +1,12 @@
 import { useState } from 'react';
-import { ArrowUpRight, Instagram, Mail, MessageCircle } from 'lucide-react';
+import { ArrowUpRight, Facebook, Instagram, MessageCircle } from 'lucide-react';
 import { BRAND_DATA, type ContactPlaceholder } from '../data/perfumes';
 import { useReveal } from '../hooks/useReveal';
 
 function ChannelIcon({ id }: { id: ContactPlaceholder['id'] }) {
   if (id === 'instagram') return <Instagram className="h-4 w-4 stroke-[1.35]" />;
   if (id === 'whatsapp') return <MessageCircle className="h-4 w-4 stroke-[1.35]" />;
-  return <Mail className="h-4 w-4 stroke-[1.35]" />;
+  return <Facebook className="h-4 w-4 stroke-[1.35]" />;
 }
 
 export function Contact() {

@@ -50,9 +50,16 @@ export function Navbar() {
         <a
           href="#home"
           onClick={() => setMobileOpen(false)}
-          className="font-editorial text-base tracking-[0.22em] text-[#FFFFFF] transition-opacity duration-300 hover:opacity-80 min-[380px]:text-lg min-[380px]:tracking-[0.28em] sm:text-2xl sm:tracking-[0.34em]"
+          className="inline-flex items-center gap-3 transition-opacity duration-300 hover:opacity-85 sm:gap-3.5"
         >
-          {BRAND_DATA.brandName}
+          <img
+            src="/images/logo.png"
+            alt="MAAN NOIRE emblem"
+            className="h-9 w-9 shrink-0 rounded-full object-contain sm:h-11 sm:w-11"
+          />
+          <span className="font-editorial text-base tracking-[0.22em] text-[#FFFFFF] min-[380px]:text-lg min-[380px]:tracking-[0.28em] sm:text-2xl sm:tracking-[0.34em]">
+            {BRAND_DATA.brandName}
+          </span>
         </a>
 
         {/* Desktop links */}

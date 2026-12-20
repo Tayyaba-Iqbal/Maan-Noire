@@ -8,12 +8,19 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 min-[380px]:px-6 sm:px-10 lg:px-14">
         <div className="flex flex-col items-center justify-between gap-8 text-center md:flex-row md:items-start md:gap-10 md:text-left">
           {/* Brand Wordmark & Tagline */}
-          <div>
+          <div className="flex flex-col items-center md:items-start">
             <a
               href="#home"
-              className="font-editorial text-xl font-light uppercase tracking-[0.28em] text-[#FFFFFF] sm:text-2xl sm:tracking-[0.34em]"
+              className="inline-flex items-center gap-3 transition-opacity duration-300 hover:opacity-85 sm:gap-3.5"
             >
-              {BRAND_DATA.brandName}
+              <img
+                src="/images/logo.png"
+                alt="MAAN NOIRE emblem"
+                className="h-10 w-10 shrink-0 rounded-full object-contain sm:h-12 sm:w-12"
+              />
+              <span className="font-editorial text-xl font-light uppercase tracking-[0.28em] text-[#FFFFFF] sm:text-2xl sm:tracking-[0.34em]">
+                {BRAND_DATA.brandName}
+              </span>
             </a>
             <p className="mt-3 text-[10px] font-light uppercase tracking-[0.24em] text-[#777777] sm:tracking-[0.3em]">
               {BRAND_DATA.tagline}
