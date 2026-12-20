@@ -81,9 +81,9 @@ export const BRAND_DATA = {
       {
         id: 'whatsapp',
         label: 'WhatsApp',
-        placeholderValue: 'WhatsApp Concierge Placeholder',
+        placeholderValue: '+92 316 4900089',
         actionLabel: 'Message on WhatsApp',
-        href: null,
+        href: 'https://wa.me/923164900089',
       },
       {
         id: 'email',

@@ -1,7 +1,7 @@
 export function WhatsAppButton() {
   return (
     <a
-      href="https://wa.me/923227204787"
+      href="https://wa.me/923164900089"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with MAAN NOIRE on WhatsApp"
